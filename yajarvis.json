@@ -1,15 +1,1 @@
-{
-  "client_id": "https://shamandevik.github.io/yajarvis-oauth/yajarvis.json",
-  "client_name": "YaJarvis Samokat Cart",
-  "redirect_uris": [
-    "http://127.0.0.1:53682/callback"
-  ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
-  "response_types": [
-    "code"
-  ],
-  "token_endpoint_auth_method": "none"
-}
+{"client_id":"https://example.org/client.json","client_name":"ChatGPT","redirect_uris":["http://127.0.0.1:48971/callback"],"token_endpoint_auth_method":"none","grant_types":["authorization_code","refresh_token"],"response_types":["code"]}
